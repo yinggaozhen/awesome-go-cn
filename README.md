@@ -1029,7 +1029,7 @@ _协助构建分布式系统的包。 (翻译出错了? 试试 [英文版](READM
 - [rain](https://github.com/cenkalti/rain) **star:1103** BitTorrent客户端和库。   [![godoc][D]](https://godoc.org/github.com/cenkalti/rain)
 - [arpc](https://github.com/lesismal/arpc) **star:1087** 更有效的网络通信，支持双向呼叫、通知、广播。   [![godoc][D]](https://godoc.org/github.com/lesismal/arpc)
 - [raft](https://github.com/etcd-io/raft) **star:983** Raft consensus协议的实现。 by CoreOS。   [![近一周有更新][G]](https://github.com/etcd-io/raft)   [![godoc][D]](https://godoc.org/github.com/etcd-io/raft)
-- [ringpop-go](https://github.com/uber/ringpop-go) **star:872** 可伸缩的，容错、应用分层的的Go应用程序。   [![godoc][D]](https://godoc.org/github.com/uber/ringpop-go)
+- [ringpop-go](https://github.com/uber/ringpop-go) **star:872** 可伸缩的，容错、应用分层的 Go应用程序。   [![godoc][D]](https://godoc.org/github.com/uber/ringpop-go)
 - [Temporal](https://github.com/temporalio/sdk-go) **star:819** Durable execution system for making code fault-tolerant and simple.   [![近一周有更新][G]](https://github.com/temporalio/sdk-go)   [![godoc][D]](https://godoc.org/github.com/temporalio/sdk-go)
 - [opentelemetry-go-auto-instrumentation](https://github.com/alibaba/opentelemetry-go-auto-instrumentation) **star:775** OpenTelemetry Compile-Time Instrumentation for Golang.   [![近一周有更新][G]](https://github.com/alibaba/opentelemetry-go-auto-instrumentation)   [![godoc][D]](https://godoc.org/github.com/alibaba/opentelemetry-go-auto-instrumentation)   [![包含中文文档][CN]](https://github.com/alibaba/opentelemetry-go-auto-instrumentation)
 - [consistent](https://github.com/buraksezer/consistent) **star:767** Consistent hashing with bounded loads。   [![godoc][D]](https://godoc.org/github.com/buraksezer/consistent)
